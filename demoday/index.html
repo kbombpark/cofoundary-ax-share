@@ -6,12 +6,11 @@
 <meta name="robots" content="noindex">
 <title>AX Lab 1기 Demo Day · Cofoundary</title>
 <meta name="description" content="지난 7주 수고 많으셨습니다. 마지막 8주차, 12월 11일 금요일 저녁 7시, 라운지 성수에서 AX Lab 1기 데모데이가 열립니다.">
-<meta property="og:title" content="AX Lab 1기 데모데이에 초대합니다 · Cofoundary">
+<meta property="og:title" content="AX Lab 1기 Demo Day · Cofoundary">
 <meta property="og:description" content="12월 11일 금요일 저녁 7시 · 라운지 성수">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kbombpark.github.io/cofoundary-ax-share/demoday/">
 <meta property="og:image" content="https://kbombpark.github.io/cofoundary-ax-share/demoday/img/lecture.jpg">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Noto+Serif+KR:wght@300;400;600&family=Noto+Sans+KR:wght@300;400;500&display=swap">
@@ -160,35 +159,6 @@ footer{padding:28px var(--pad) 40px;display:flex;justify-content:space-between;b
   .hero .sub{font-size:15px;margin-top:18px}
   .facts div+div{padding-left:16px}
 }
-
-/* personal greeting */
-.greet{display:none;position:relative;z-index:2;margin-bottom:18px;font-family:var(--serif);font-weight:400;font-size:clamp(15px,1.4vw,19px);color:var(--ivory);
-  padding:10px 18px;border:1px solid var(--gold-soft);background:rgba(13,13,15,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.greet.on{display:inline-block}
-.greet b{font-weight:600;color:var(--gold)}
-.nav-cta{font-family:var(--serif);font-size:14px;text-decoration:none;color:var(--ivory);border:1px solid var(--gold-soft);padding:8px 16px;transition:background .4s,color .4s}
-.nav-cta:hover{background:var(--gold);color:var(--ink)}
-.nav-right{display:flex;align-items:center;gap:28px}
-/* invite builder */
-.maker{margin-top:44px;text-align:left;border-top:1px solid rgba(160,130,80,.35);padding-top:36px}
-.maker .caps{color:#8a7a5c}
-.maker h4{font-family:var(--serif);font-weight:400;font-size:22px;margin:8px 0 22px;color:#1b1a18}
-.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.fields label{display:block;font-size:12.5px;letter-spacing:.04em;color:#6d665b;margin-bottom:6px}
-.fields input{width:100%;font-family:var(--serif);font-size:17px;color:#1b1a18;background:transparent;border:0;border-bottom:1px solid rgba(27,26,24,.35);padding:8px 2px;border-radius:0;outline:none;transition:border-color .3s}
-.fields input:focus{border-color:#9a7b45}
-.preview{margin-top:24px;background:rgba(255,255,255,.45);border:1px solid rgba(160,130,80,.3);padding:18px 20px;font-family:var(--serif);font-size:15px;line-height:1.85;color:#3a362f;white-space:pre-line;min-height:120px;overflow-wrap:anywhere}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.btn{font-family:var(--serif);font-size:15px;cursor:pointer;border:1px solid #1b1a18;background:#1b1a18;color:var(--paper);padding:12px 20px;transition:background .3s,color .3s}
-.btn.ghost{background:transparent;color:#1b1a18}
-.btn:hover{background:#9a7b45;border-color:#9a7b45;color:#fff}
-.btn:disabled{opacity:.4;cursor:not-allowed}
-.toast{margin-top:12px;font-size:13.5px;color:#7a6a48;min-height:20px}
-.hint{margin-top:14px;font-size:12.5px;color:#8a8173;line-height:1.7}
-.invited{display:none;margin-top:30px;font-family:var(--serif);font-size:16px;color:#4a463f;border-top:1px solid rgba(160,130,80,.35);padding-top:24px}
-.invited.on{display:block}
-.invited b{color:#1b1a18}
-@media (max-width:860px){.fields{grid-template-columns:1fr}.nav-cta{padding:7px 12px;font-size:13px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none}.reveal-line>span{transform:none}.fade-in{opacity:1}}
 </style>
 </head>
@@ -210,14 +180,13 @@ footer{padding:28px var(--pad) 40px;display:flex;justify-content:space-between;b
 <path d="M297.083 65.8291C306.184 66.384 315.141 68.4474 323.586 71.9453C333.577 76.084 342.656 82.1508 350.303 89.7979C357.95 97.4451 364.017 106.524 368.155 116.516C371.653 124.96 373.717 133.917 374.271 143.018H334.093C332.057 120.75 316.61 103.006 297.083 100.385V65.8291Z" fill="#1070FC"/>
 </svg>
 </a>
-  <div class="nav-right"><span class="caps">AX Lab · Cohort 01 · Demo Day</span><a class="nav-cta" href="#invite">지인 초대하기</a></div>
+  <span class="caps">AX Lab · Cohort 01 · Demo Day</span>
 </header>
 
 <main id="top">
 <div class="hero">
   <div class="bg" id="heroBg"><img src="img/lecture.jpg" alt="AX Lab 1기 강의 장면"></div>
   <div class="in">
-    <div class="greet" id="greet"></div>
     <div class="eyebrow fade-in">The eighth week — the final evening</div>
     <h1><span class="reveal-line"><span>지난 7주,</span></span><span class="reveal-line"><span>수고 많으셨습니다.</span></span><span class="reveal-line small"><span>마지막 8주차, 대망의 <em>데모데이</em>에 모십니다.</span></span></h1>
     <p class="sub fade-in">직접 만들고, 고치고, 실제 일에 적용해 온 시간을 함께 나누는 밤입니다.</p>
@@ -262,28 +231,11 @@ footer{padding:28px var(--pad) 40px;display:flex;justify-content:space-between;b
   </div>
 </section>
 
-<section class="invite" id="invite">
+<section class="invite">
   <div class="card r">
     <div class="eyebrow">You are welcome to bring a guest</div>
     <h3>우리 교육을 소개하고 싶은 분들을<br>초대해 주세요</h3>
     <p>함께 보면 좋을 동료 대표님, 파트너, 지인 누구나 좋습니다.<br>1기의 7주가 어떤 변화를 만들었는지 직접 보실 수 있는 자리입니다.<br>초대하실 분이 있으면 미리 운영진에게 이름과 인원을 알려 주세요.</p>
-    <div class="invited" id="invited"></div>
-    <div class="maker">
-      <div class="caps">Invitation link</div>
-      <h4>초대 링크 만들기</h4>
-      <div class="fields">
-        <div><label for="fFrom">보내는 분 (예: 코파운더리 박기범 대표)</label><input id="fFrom" maxlength="40" autocomplete="off"></div>
-        <div><label for="fTo">받는 분 (예: 김민지 대표님)</label><input id="fTo" maxlength="40" autocomplete="off"></div>
-      </div>
-      <div class="preview" id="preview"></div>
-      <div class="actions">
-        <button class="btn" id="bShare" type="button">초대장 보내기</button>
-        <button class="btn ghost" id="bCopy" type="button">메시지 복사</button>
-        <button class="btn ghost" id="bLink" type="button">링크만 복사</button>
-      </div>
-      <div class="toast" id="toast" role="status" aria-live="polite"></div>
-      <p class="hint">링크를 받은 분이 열면 페이지 맨 위에 "○○님을 초대합니다" 인사가 보입니다. 이름은 링크 안에만 담기고 어디에도 저장되지 않습니다. 참석 여부는 초대한 분께 직접 회신받아, 미리 운영진에게 이름과 인원을 알려 주세요.</p>
-    </div>
     <div class="orn">✦</div>
   </div>
 </section>
@@ -347,50 +299,6 @@ footer{padding:28px var(--pad) 40px;display:flex;justify-content:space-between;b
     if(venue){var r=venue.parentElement.getBoundingClientRect();var p=(r.top+r.height/2-window.innerHeight/2)/window.innerHeight;venue.style.transform='translate3d(0,'+(p*-60)+'px,0)';}
   }
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
-
-  // ---- invitation link (names live only in the #fragment; nothing is stored or sent) ----
-  var BASE=location.origin+location.pathname;
-  function enc(o){var j=JSON.stringify(o);return btoa(unescape(encodeURIComponent(j))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
-  function dec(t){try{t=t.replace(/-/g,'+').replace(/_/g,'/');while(t.length%4)t+='=';return JSON.parse(decodeURIComponent(escape(atob(t))));}catch(e){return null;}}
-  function clean(v){return (v||'').replace(/[<>]/g,'').trim().slice(0,40);}
-  function esc(v){var d=document.createElement('div');d.textContent=v;return d.innerHTML;}
-  var m=location.hash.match(/inv=([A-Za-z0-9_-]+)/), inv=m?dec(m[1]):null;
-  if(inv&&(inv.f||inv.t)){
-    var f=clean(inv.f), t=clean(inv.t);
-    var g=document.getElementById('greet');
-    g.innerHTML=(t?'<b>'+esc(t)+'</b>, ':'')+(f?'<b>'+esc(f)+'</b>의 초대장입니다':'초대합니다');
-    g.classList.add('on');
-    var iv=document.getElementById('invited');
-    iv.innerHTML=(f?'<b>'+esc(f)+'</b>께서 보내신 초대장입니다. ':'')+'참석하실 수 있다면 초대해 주신 분께 회신 부탁드립니다.';
-    iv.classList.add('on');
-  }
-  var fFrom=document.getElementById('fFrom'), fTo=document.getElementById('fTo'), pv=document.getElementById('preview'), toast=document.getElementById('toast');
-  function link(){var f=clean(fFrom.value),t=clean(fTo.value);return (f||t)?BASE+'#inv='+enc({f:f,t:t}):BASE;}
-  function msg(){
-    var f=clean(fFrom.value), t=clean(fTo.value);
-    return (t?t+', 안녕하세요.\n':'안녕하세요.\n')+
-      (f?f+'입니다.\n':'')+
-      '제가 지난 7주 동안 참여한 Cofoundary AX Lab 1기의 마지막 데모데이에 초대하고 싶어 연락드립니다.\n'+
-      '각 회사가 AI로 직접 만든 결과물과 달라진 숫자를 나누는 자리입니다.\n\n'+
-      '· 일시: 12월 11일(금) 오후 7시\n· 장소: 라운지 성수 (성수 CF타워 105·106호)\n\n'+
-      '자세한 안내: '+link();
-  }
-  function render(){pv.textContent=msg();}
-  fFrom.addEventListener('input',render); fTo.addEventListener('input',render); render();
-  function say(t){toast.textContent=t; clearTimeout(say.t); say.t=setTimeout(function(){toast.textContent='';},3200);}
-  function copy(text,okMsg){
-    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){say(okMsg)},function(){fallback(text,okMsg)});}
-    else fallback(text,okMsg);
-  }
-  function fallback(text,okMsg){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
-    try{document.execCommand('copy');say(okMsg);}catch(e){say('복사하지 못했습니다. 위 글을 길게 눌러 직접 복사해 주세요.');} document.body.removeChild(ta);}
-  document.getElementById('bCopy').addEventListener('click',function(){copy(msg(),'메시지를 복사했습니다. 카카오톡이나 문자에 붙여 넣어 보내세요.');});
-  document.getElementById('bLink').addEventListener('click',function(){copy(link(),'초대 링크를 복사했습니다.');});
-  var bShare=document.getElementById('bShare');
-  bShare.addEventListener('click',function(){
-    if(navigator.share){navigator.share({title:'AX Lab 1기 데모데이 초대',text:msg().replace(/\n*자세한 안내: .*$/,''),url:link()}).catch(function(){});}
-    else copy(msg(),'이 기기에서는 바로 보내기가 안 되어 메시지를 복사했습니다. 붙여 넣어 보내세요.');
-  });
   var els=document.querySelectorAll('.r');
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
