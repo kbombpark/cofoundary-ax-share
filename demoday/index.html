@@ -110,6 +110,22 @@ section{position:relative;padding:clamp(96px,14vw,200px) var(--pad)}
 .card h3{font-family:var(--serif);font-weight:400;font-size:clamp(25px,3vw,40px);line-height:1.45;letter-spacing:-.03em;margin:22px 0 26px}
 .card p{font-family:var(--serif);font-weight:300;font-size:clamp(15.5px,1.25vw,18px);line-height:2;color:#4a463f}
 .orn{display:flex;align-items:center;justify-content:center;gap:16px;color:#a88a55;margin-top:34px}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:38px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;font-family:var(--serif);font-weight:400;font-size:16px;letter-spacing:-.01em;text-decoration:none;cursor:pointer;border:1px solid #1b1a18;transition:background .4s,color .4s,gap .4s}
+.btn:hover{gap:16px}
+.btn.solid{background:#1b1a18;color:var(--paper)}
+.btn.solid:hover{background:#000}
+.btn.ghost{background:transparent;color:#1b1a18}
+.btn.ghost:hover{background:#1b1a18;color:var(--paper)}
+.card .due{margin-top:18px;font-family:var(--sans);font-size:12.5px;letter-spacing:.04em;color:#8a8478}
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);opacity:0;z-index:60;background:var(--paper);color:#1b1a18;font-family:var(--serif);font-size:15px;padding:14px 22px;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);transition:opacity .4s,transform .4s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.nav-cta{font-family:var(--serif);font-size:14px;text-decoration:none;color:var(--ink);background:var(--gold);padding:9px 18px;transition:background .4s}
+.nav-cta:hover{background:var(--ivory)}
+.nav-right{display:flex;align-items:center;gap:28px}
+.closing .actions .btn{border-color:var(--gold-soft);color:var(--ivory)}
+.closing .actions .btn.solid{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.closing .actions .btn.ghost:hover{background:var(--ivory);color:var(--ink)}
 .orn::before,.orn::after{content:"";width:64px;height:1px;background:currentColor;opacity:.6}
 
 /* venue */
@@ -153,6 +169,8 @@ footer{padding:28px var(--pad) 40px;display:flex;justify-content:space-between;b
   footer{flex-direction:column;gap:6px}
   .logo{width:112px}
   .nav .caps{display:none}
+  .nav-cta{padding:8px 14px;font-size:13px}
+  .actions{flex-direction:column;align-items:stretch}
   .hero{min-height:760px}
   .hero .in{bottom:232px}
   .hero h1{font-size:40px}
@@ -180,7 +198,7 @@ footer{padding:28px var(--pad) 40px;display:flex;justify-content:space-between;b
 <path d="M297.083 65.8291C306.184 66.384 315.141 68.4474 323.586 71.9453C333.577 76.084 342.656 82.1508 350.303 89.7979C357.95 97.4451 364.017 106.524 368.155 116.516C371.653 124.96 373.717 133.917 374.271 143.018H334.093C332.057 120.75 316.61 103.006 297.083 100.385V65.8291Z" fill="#1070FC"/>
 </svg>
 </a>
-  <span class="caps">AX Lab · Cohort 01 · Demo Day</span>
+  <div class="nav-right"><span class="caps">AX Lab · Cohort 01 · Demo Day</span><a class="nav-cta" href="https://ajpwabbi3651.jp.larksuite.com/share/base/form/shrjpqZZk65cHzR9cR1iznNp7Eg" target="_blank" rel="noopener">참석 신청</a></div>
 </header>
 
 <main id="top">
@@ -235,7 +253,12 @@ footer{padding:28px var(--pad) 40px;display:flex;justify-content:space-between;b
   <div class="card r">
     <div class="eyebrow">You are welcome to bring a guest</div>
     <h3>우리 교육을 소개하고 싶은 분들을<br>초대해 주세요</h3>
-    <p>함께 보면 좋을 동료 대표님, 파트너, 지인 누구나 좋습니다.<br>1기의 7주가 어떤 변화를 만들었는지 직접 보실 수 있는 자리입니다.<br>초대하실 분이 있으면 미리 운영진에게 이름과 인원을 알려 주세요.</p>
+    <p>함께 보면 좋을 동료 대표님, 파트너, 지인 누구나 좋습니다.<br>1기의 7주가 어떤 변화를 만들었는지 직접 보실 수 있는 자리입니다.<br>1기 대표님도 아래에서 참석 신청을 해 주시고,<br>손님께는 초대 메시지를 보내 주세요. 손님이 직접 신청합니다.</p>
+    <div class="actions">
+      <a class="btn solid" href="https://ajpwabbi3651.jp.larksuite.com/share/base/form/shrjpqZZk65cHzR9cR1iznNp7Eg" target="_blank" rel="noopener">참석 신청하기 <span aria-hidden="true">→</span></a>
+      <button class="btn ghost" type="button" data-invite>초대 메시지 보내기</button>
+    </div>
+    <div class="due">신청 마감 · 12월 9일(수) 오후 6시</div>
     <div class="orn">✦</div>
   </div>
 </section>
@@ -266,6 +289,10 @@ footer{padding:28px var(--pad) 40px;display:flex;justify-content:space-between;b
   <div class="caps r">See you on</div>
   <div class="date r">Dec <i>11</i></div>
   <p class="r">데모데이에서 뵙겠습니다.</p>
+  <div class="actions r">
+    <a class="btn solid" href="https://ajpwabbi3651.jp.larksuite.com/share/base/form/shrjpqZZk65cHzR9cR1iznNp7Eg" target="_blank" rel="noopener">참석 신청하기 <span aria-hidden="true">→</span></a>
+    <button class="btn ghost" type="button" data-invite>초대 메시지 보내기</button>
+  </div>
   <div class="logo r" aria-label="Cofoundary"><svg role="img" aria-label="Cofoundary" viewBox="0 0 1640 307" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M0 127.262C0 107.593 4.39223 90.024 13.1767 74.5557C22.1521 58.8965 34.2785 46.7701 49.5558 38.1767C65.024 29.3922 82.3065 25 101.403 25C123.746 25 143.32 30.729 160.125 42.187C176.93 53.6449 188.675 69.4951 195.359 89.7376H149.24C144.657 80.1893 138.164 73.028 129.762 68.2539C121.55 63.4797 112.002 61.0926 101.117 61.0926C89.4677 61.0926 79.06 63.8616 69.8937 69.3997C60.9182 74.7467 53.8525 82.3854 48.6964 92.3156C43.7313 102.246 41.2487 113.895 41.2487 127.262C41.2487 140.439 43.7313 152.088 48.6964 162.209C53.8525 172.14 60.9182 179.874 69.8937 185.412C79.06 190.759 89.4677 193.432 101.117 193.432C112.002 193.432 121.55 191.045 129.762 186.271C138.164 181.306 144.657 174.049 149.24 164.501H195.359C188.675 184.934 176.93 200.88 160.125 212.338C143.511 223.605 123.937 229.238 101.403 229.238C82.3065 229.238 65.024 224.942 49.5558 216.348C34.2785 207.564 22.1521 195.437 13.1767 179.969C4.39223 164.501 0 146.932 0 127.262Z" fill="currentColor"/>
 <path d="M1639.6 64.7998L1540.6 306.6H1512.4L1544.8 227.4L1478.5 64.7998H1508.8L1560.4 198L1611.4 64.7998H1639.6Z" fill="currentColor"/>
@@ -283,6 +310,7 @@ footer{padding:28px var(--pad) 40px;display:flex;justify-content:space-between;b
 </section>
 </main>
 
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <footer><span class="caps">Cofoundary · AX Lab Cohort 01</span><span class="caps">Demo Day · 2026.12.11</span></footer>
 
 <script>
@@ -304,6 +332,28 @@ footer{padding:28px var(--pad) 40px;display:flex;justify-content:space-between;b
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
     els.forEach(function(el,i){el.style.transitionDelay=(el.parentElement.children.length>1?(Array.prototype.indexOf.call(el.parentElement.children,el)%4)*0.09:0)+'s';io.observe(el);});
   } else { els.forEach(function(el){el.classList.add('on')}); }
+
+  var PAGE='https://kbombpark.github.io/cofoundary-ax-share/demoday/';
+  var FORM='https://ajpwabbi3651.jp.larksuite.com/share/base/form/shrjpqZZk65cHzR9cR1iznNp7Eg';
+  var MSG='AX Lab 데모데이에 초대합니다.\n\n제가 8주 동안 참여한 AI 실무 교육 AX Lab 1기의 데모데이입니다. 참가 기업들이 AI로 바꾼 업무를 직접 보여 주는 자리입니다.\n\n· 12월 11일(금) 오후 7시\n· 라운지 성수 (서울 성동구 성수일로10길 12 성수 CF타워 105·106호)\n\n오실 수 있으면 12월 9일(수) 오후 6시까지 신청해 주세요.\n신청: '+FORM+'\n안내: '+PAGE;
+  var toast=document.getElementById('toast'),tt;
+  function say(t){toast.textContent=t;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},2600);}
+  function copy(){
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(MSG).then(function(){say('초대 메시지를 복사했습니다. 카카오톡이나 문자에 붙여 넣어 보내 주세요.')},fallback);}
+    else fallback();
+  }
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=MSG;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');say('초대 메시지를 복사했습니다. 카카오톡이나 문자에 붙여 넣어 보내 주세요.');}catch(e){say('복사하지 못했습니다. 이 페이지 주소를 직접 보내 주세요.');}
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('[data-invite]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var touch=window.matchMedia('(pointer:coarse)').matches;
+      if(navigator.share&&touch){navigator.share({title:'AX Lab 1기 데모데이 초대',text:MSG}).catch(function(e){if(e&&e.name!=='AbortError')copy();});}
+      else copy();
+    });
+  });
 })();
 </script>
 </body>
