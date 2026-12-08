@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>패션 기업 직무별 AI 교육안</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="패션 기업 직무별 AI 교육안을 한 장으로 정리한 내부 공유용 요약 페이지입니다. 3시간 수업 흐름 막대, 세 회차 구성 카드, 규칙, 미팅 확인 사항과 하반기 후보를 보여 줍니다. 교육 제안서, 커리큘럼 요약, 원페이저에 해당합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE work: an internal one-page brief for teammates, calm and dense
+   IDEA a class timetable card handed out before a workshop
+   PICTURE the 3-hour session drawn to true time scale, then three session cards in their colours
+   COLOUR white ground, ink #12151C, Cofoundary function colours: MD pink, design blue, sales green
+   TYPE IBM Plex Sans KR for everything, weights for contrast
+   LAYOUT title + conclusion, full-width time bar, three equal columns; stack under 720px */
+:root{color-scheme:light dark;
+--bg:light-dark(#FFFFFF,#0E1014);--sf:light-dark(#F7F8FA,#161920);--ink:light-dark(#12151C,#ECEEF2);--ink2:light-dark(#465063,#B3BAC7);--mut:light-dark(#768092,#8A92A1);--line:light-dark(#E1E4EA,#2A2F39);
+--c1:light-dark(#D6336C,#E8487F);--c1s:light-dark(#FCEAF0,#33192A);--c2:light-dark(#1C7ED6,#3A96E8);--c2s:light-dark(#E7F1FC,#152639);--c3:light-dark(#2F9E44,#3DAE55);--c3s:light-dark(#E8F5EB,#152B1D);--wn:light-dark(#C25E00,#F2A33A);--wns:light-dark(#FFF1E0,#33240F)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(24px,4vw,56px) max(4vw,16px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.logo{height:20px;width:auto;color:var(--ink);display:block}
+.meta{font-size:13px;color:var(--mut)}
+.int{font-size:13px;font-weight:600;color:var(--wn);background:var(--wns);padding:4px 10px;border-radius:6px;white-space:nowrap}
+h1{font-size:clamp(32px,4.6vw,48px);line-height:1.08;letter-spacing:-.02em;margin:32px 0 12px;text-wrap:balance;font-weight:700}
+.lead{font-size:18px;color:var(--ink2);max-width:62ch;margin:0 0 28px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:36px}
+.facts div{background:var(--bg);padding:14px 16px}
+.facts b{display:block;font-size:22px;font-weight:700;white-space:nowrap}
+.facts span{font-size:13px;color:var(--mut)}
+h2{font-size:22px;line-height:1.25;margin:0 0 14px;font-weight:700}
+section{margin-bottom:40px}
+.bar{display:flex;border-radius:10px;overflow:hidden;min-height:96px;border:1px solid var(--line)}
+.seg{padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--line);background:var(--sf)}
+.seg:last-child{border-right:0}
+.seg.main{background:var(--ink);color:var(--bg)}
+.seg b{font-size:15px;font-weight:600;line-height:1.3}
+.seg i{font-style:normal;font-size:13px;opacity:.8;white-space:nowrap}
+.under{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.under p{margin:0;font-size:15px;color:var(--ink2)}
+.under strong{color:var(--ink);display:block;font-size:15px}
+.box4{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.box4 span{font-size:13px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card .top{padding:16px 18px;background:var(--s);border-bottom:1px solid var(--line)}
+.card .no{font-size:13px;font-weight:700;color:var(--c)}
+.card h3{font-size:20px;margin:2px 0 4px;line-height:1.25}
+.card .who{font-size:13px;color:var(--ink2);margin:0}
+.card .body{padding:14px 18px 18px;display:grid;gap:12px;flex:1}
+.card dt{font-size:13px;color:var(--mut)}
+.card dd{margin:0;font-size:15px}
+.card ul{margin:0;padding-left:18px;font-size:15px}
+.card .n{display:flex;align-items:baseline;gap:6px}
+.card .n b{font-size:28px;font-weight:700;color:var(--c);line-height:1}
+.card .n span{font-size:13px;color:var(--mut)}
+.k1{--c:var(--c1);--s:var(--c1s)}.k2{--c:var(--c2);--s:var(--c2s)}.k3{--c:var(--c3);--s:var(--c3s)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.rules{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.rules li{padding:12px 14px;background:var(--sf);border-radius:8px;font-size:15px}
+.rules li b{display:block;font-size:15px}
+.ask{margin:0;padding-left:22px;display:grid;gap:8px;font-size:15px}
+.ask li:first-child{font-weight:600}
+.flag{display:inline-block;font-size:12px;font-weight:600;color:var(--wn);background:var(--wns);padding:1px 7px;border-radius:5px;margin-left:4px;vertical-align:1px}
+.later{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.later div{border:1px dashed var(--line);border-radius:10px;padding:14px 16px}
+.later b{display:block}
+.later p{margin:4px 0 0;font-size:15px;color:var(--ink2)}
+.note{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px;margin-top:8px}
+.note a{color:inherit}
+@media(max-width:860px){.cards{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}.under{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bar{flex-direction:column}.seg{flex:none!important;flex-direction:row;align-items:center;gap:12px;border-right:0;border-bottom:1px solid var(--line)}.seg:last-child{border-bottom:0}.later{grid-template-columns:minmax(0,1fr)}.lead{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+<svg class="logo" role="img" aria-label="Cofoundary" viewBox="0 0 129 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 9.96183C0 8.42214 0.343815 7.04688 1.03144 5.83605C1.73402 4.61028 2.68325 3.66105 3.87912 2.98837C5.08995 2.30074 6.44278 1.95693 7.93763 1.95693C9.6866 1.95693 11.2188 2.40538 12.5343 3.30229C13.8497 4.1992 14.7691 5.43992 15.2923 7.02445H11.6822C11.3235 6.27703 10.8152 5.71646 10.1575 5.34275C9.51469 4.96904 8.76727 4.78219 7.91521 4.78219C7.00335 4.78219 6.18866 4.99894 5.47113 5.43244C4.76856 5.851 4.21546 6.44894 3.81186 7.22626C3.4232 8.00358 3.22887 8.91543 3.22887 9.96183C3.22887 10.9933 3.4232 11.9051 3.81186 12.6974C4.21546 13.4747 4.76856 14.0801 5.47113 14.5136C6.18866 14.9322 7.00335 15.1415 7.91521 15.1415C8.76727 15.1415 9.51469 14.9546 10.1575 14.5809C10.8152 14.1922 11.3235 13.6242 11.6822 12.8768H15.2923C14.7691 14.4763 13.8497 15.7245 12.5343 16.6214C11.2338 17.5033 9.70155 17.9443 7.93763 17.9443C6.44278 17.9443 5.08995 17.608 3.87912 16.9353C2.68325 16.2477 1.73402 15.2984 1.03144 14.0876C0.343815 12.8768 0 11.5015 0 9.96183Z" fill="currentColor"/>
+<path d="M128.344 5.07239L120.595 24H118.387L120.923 17.8004L115.734 5.07239H118.105L122.145 15.499L126.137 5.07239H128.344Z" fill="currentColor"/>
+<path d="M110.637 7.16242C111.013 6.42661 111.545 5.85518 112.234 5.44813C112.938 5.04109 113.791 4.83756 114.793 4.83756V7.045H114.23C111.835 7.045 110.637 8.34442 110.637 10.9432V17.9413H108.5V5.0724H110.637V7.16242Z" fill="currentColor"/>
+<path d="M93.2407 11.4599C93.2407 10.1448 93.5069 8.99411 94.0392 8.00781C94.5715 7.00585 95.2994 6.2309 96.2231 5.68295C97.1625 5.135 98.2035 4.86103 99.3464 4.86103C100.474 4.86103 101.452 5.10369 102.282 5.58902C103.112 6.07434 103.73 6.68491 104.137 7.42072V5.07238H106.297V17.9413H104.137V15.546C103.714 16.2974 103.08 16.9237 102.235 17.4246C101.405 17.91 100.434 18.1526 99.3229 18.1526C98.1801 18.1526 97.1468 17.8708 96.2231 17.3072C95.2994 16.7436 94.5715 15.953 94.0392 14.9354C93.5069 13.9178 93.2407 12.7593 93.2407 11.4599ZM104.137 11.4833C104.137 10.5127 103.941 9.6673 103.55 8.94714C103.159 8.22698 102.626 7.67904 101.953 7.3033C101.296 6.91191 100.568 6.71622 99.7691 6.71622C98.9707 6.71622 98.2427 6.90409 97.5852 7.27982C96.9276 7.65556 96.4032 8.2035 96.0118 8.92366C95.6204 9.64381 95.4247 10.4892 95.4247 11.4599C95.4247 12.4462 95.6204 13.3072 96.0118 14.043C96.4032 14.7632 96.9276 15.319 97.5852 15.7104C98.2427 16.0861 98.9707 16.274 99.7691 16.274C100.568 16.274 101.296 16.0861 101.953 15.7104C102.626 15.319 103.159 14.7632 103.55 14.043C103.941 13.3072 104.137 12.454 104.137 11.4833Z" fill="currentColor"/>
+<path d="M78.4669 11.4599C78.4669 10.1448 78.7331 8.99415 79.2654 8.00785C79.7977 7.00589 80.5256 6.23094 81.4493 5.683C82.3886 5.13505 83.4376 4.86108 84.5961 4.86108C85.598 4.86108 86.5296 5.09591 87.3906 5.56558C88.2517 6.01959 88.9092 6.62233 89.3632 7.3738V0.563618H91.5237V17.9413H89.3632V15.5225C88.9405 16.2897 88.3143 16.9237 87.4845 17.4247C86.6548 17.91 85.6841 18.1527 84.5726 18.1527C83.4297 18.1527 82.3886 17.8709 81.4493 17.3073C80.5256 16.7437 79.7977 15.9531 79.2654 14.9355C78.7331 13.9178 78.4669 12.7593 78.4669 11.4599ZM89.3632 11.4834C89.3632 10.5127 89.1675 9.66735 88.7761 8.94719C88.3847 8.22703 87.8524 7.67908 87.1793 7.30335C86.5217 6.91196 85.7937 6.71627 84.9953 6.71627C84.1969 6.71627 83.4689 6.90413 82.8113 7.27987C82.1538 7.6556 81.6294 8.20355 81.238 8.92371C80.8466 9.64386 80.6509 10.4893 80.6509 11.4599C80.6509 12.4462 80.8466 13.3073 81.238 14.0431C81.6294 14.7632 82.1538 15.319 82.8113 15.7104C83.4689 16.0861 84.1969 16.274 84.9953 16.274C85.7937 16.274 86.5217 16.0861 87.1793 15.7104C87.8524 15.319 88.3847 14.7632 88.7761 14.0431C89.1675 13.3073 89.3632 12.454 89.3632 11.4834Z" fill="currentColor"/>
+<path d="M71.3755 4.83756C72.9411 4.83756 74.2092 5.31506 75.1798 6.27005C76.1505 7.20939 76.6358 8.57142 76.6358 10.3562V17.9413H74.5223V10.6614C74.5223 9.37769 74.2014 8.39921 73.5595 7.72602C72.9176 7.03717 72.0409 6.69275 70.9293 6.69275C69.8021 6.69275 68.9019 7.045 68.2288 7.7495C67.5712 8.45401 67.2425 9.47945 67.2425 10.8258V17.9413H65.1055V5.0724H67.2425V6.9041C67.6652 6.24657 68.2366 5.73776 68.9567 5.37768C69.6926 5.0176 70.4988 4.83756 71.3755 4.83756Z" fill="currentColor"/>
+<path d="M62.9846 5.07239V17.9413H60.8476V16.0391C60.4405 16.6967 59.8691 17.2133 59.1333 17.589C58.4131 17.9491 57.6147 18.1292 56.738 18.1292C55.736 18.1292 54.8358 17.9256 54.0374 17.5186C53.239 17.0959 52.6049 16.4697 52.1352 15.6399C51.6812 14.8102 51.4542 13.8004 51.4542 12.6106V5.07239H53.5677V12.3288C53.5677 13.5969 53.8887 14.5753 54.5305 15.2642C55.1724 15.9374 56.0491 16.274 57.1607 16.274C58.3035 16.274 59.2037 15.9217 59.8613 15.2172C60.5188 14.5127 60.8476 13.4873 60.8476 12.1409V5.07239H62.9846Z" fill="currentColor"/>
+<path d="M43.4936 18.1526C42.2881 18.1526 41.1922 17.8787 40.2059 17.3307C39.2353 16.7828 38.4682 16.0078 37.9046 15.0059C37.3566 13.9882 37.0826 12.8141 37.0826 11.4833C37.0826 10.1683 37.3644 9.00976 37.928 8.00781C38.5073 6.99019 39.2901 6.21524 40.2764 5.68295C41.2627 5.135 42.3664 4.86103 43.5875 4.86103C44.8087 4.86103 45.9124 5.135 46.8987 5.68295C47.885 6.21524 48.66 6.98236 49.2236 7.98432C49.8028 8.98628 50.0924 10.1526 50.0924 11.4833C50.0924 12.8141 49.795 13.9882 49.2001 15.0059C48.6208 16.0078 47.8302 16.7828 46.8282 17.3307C45.8263 17.8787 44.7147 18.1526 43.4936 18.1526ZM43.4936 16.274C44.2607 16.274 44.9809 16.0939 45.6541 15.7338C46.3273 15.3738 46.8674 14.8336 47.2744 14.1135C47.6971 13.3933 47.9085 12.5166 47.9085 11.4833C47.9085 10.4501 47.705 9.57336 47.2979 8.85321C46.8909 8.13305 46.3586 7.60076 45.701 7.25634C45.0435 6.89626 44.3312 6.71622 43.5641 6.71622C42.7813 6.71622 42.0611 6.89626 41.4036 7.25634C40.7617 7.60076 40.2451 8.13305 39.8537 8.85321C39.4623 9.57336 39.2666 10.4501 39.2666 11.4833C39.2666 12.5323 39.4545 13.4168 39.8302 14.137C40.2216 14.8571 40.7382 15.3972 41.3801 15.7573C42.022 16.1017 42.7265 16.274 43.4936 16.274Z" fill="currentColor"/>
+<path d="M36.955 6.83367H34.2544V17.9413H32.1174V6.83367H30.4501V5.07242H32.1174V4.15657C32.1174 2.71625 32.4853 1.66733 33.2211 1.00979C33.9726 0.336599 35.1702 3.8147e-06 36.8141 3.8147e-06V1.78474C35.8747 1.78474 35.2094 1.97261 34.818 2.34834C34.4422 2.70842 34.2544 3.31116 34.2544 4.15657V5.07242H36.955V6.83367Z" fill="currentColor"/>
+<path d="M22.8626 7.83147C21.0361 7.83157 19.555 9.51321 19.5549 11.5873C19.5549 13.6615 21.036 15.3431 22.8626 15.3432C24.6321 15.3432 26.0767 13.7652 26.1653 11.7807L26.1702 11.5873H29.3088C29.3088 12.8623 28.9313 14.1092 28.2229 15.1694C27.5146 16.2294 26.5073 17.0555 25.3293 17.5434C24.1515 18.0312 22.8552 18.1593 21.6047 17.9106C20.3543 17.6618 19.2055 17.0475 18.304 16.1459C17.4025 15.2444 16.789 14.0956 16.5403 12.8451C16.2916 11.5947 16.4186 10.2985 16.9065 9.12053C17.3944 7.94258 18.2214 6.93533 19.2815 6.22697C20.3415 5.51884 21.5878 5.14104 22.8626 5.14104V7.83147Z" fill="currentColor"/>
+<path d="M23.2551 5.1534C23.9674 5.19695 24.6684 5.35817 25.3293 5.63191C26.1113 5.95582 26.8226 6.42996 27.4211 7.0284C28.0197 7.62693 28.4946 8.33819 28.8186 9.12019C29.0924 9.78127 29.2518 10.483 29.2952 11.1954H26.1526C25.9933 9.45218 24.7837 8.06378 23.2551 7.85847V5.1534Z" fill="#1070FC"/>
+</svg>
+    <span class="meta">2026년 12월 8일 · 고객사 미팅 전</span>
+  </div>
+  <span class="int">내부 공유</span>
+</header>
+
+<h1>패션 현업의 암묵지로 설계한<br>패션 기업 직무별 AI 교육안</h1>
+<p class="lead">패션 실무에서 판단을 가르는 것은 회사와 직무마다 다른 기준입니다. AI가 일반론을 내는 이유는 그 기준을 모르기 때문입니다. 이 교육안은 우리가 패션 업무를 정리하며 얻은 암묵지에서 출발해, 참가자가 자기 기준을 꺼내 사내 LLM에 주는 방법을 가르칩니다. 교육 이름은 "내 기준을 아는 AI 만들기"입니다.</p>
+
+<div class="facts">
+  <div><b>3회 × 3시간</b><span>1인 1회차</span></div>
+  <div><b>병목 1개</b><span>참가자마다 하나를 풉니다</span></div>
+  <div><b>템플릿 1개</b><span>필수 결과물</span></div>
+  <div><b>사내 LLM</b><span>엑셀·웹 검색·외부 연동 불가</span></div>
+</div>
+
+<section>
+  <h2>3시간은 실습에 가장 많이 씁니다</h2>
+  <div class="bar" id="bar"></div>
+  <div class="under">
+    <p><strong>네 칸 틀로 기준을 적습니다</strong>보고서든 메일이든 같은 틀입니다.<span class="box4"><span>대상</span><span>필수</span><span>금지</span><span>과거 실패</span></span></p>
+    <p><strong>결과물은 내 병목 템플릿 1개입니다</strong>대부분 보고서 자동 작성 템플릿이고, 부서 간 전달이 병목이면 전달서 템플릿을 만듭니다.</p>
+    <p><strong>고친 곳이 내 암묵지입니다</strong>AI 초안에서 내가 고친 곳을 기록해 다음 템플릿에 넣고, 기존 방식과 걸린 시간을 비교합니다.</p>
+  </div>
+</section>
+
+<section>
+  <h2>회차는 다루는 판단의 종류로 나눕니다</h2>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section class="two">
+  <div>
+    <h2>사내 LLM 조건에 맞췄습니다</h2>
+    <ul class="rules">
+      <li><b>엑셀 업로드 불가</b>계산과 순위·증감률은 원본 엑셀에서 하고, 표를 붙여넣거나 캡처해 AI에는 해석과 문장을 맡깁니다. 캡처 숫자는 원본과 대조합니다.</li>
+      <li><b>웹 검색 불가</b>트렌드·시장 자료는 PDF로 준비해 옵니다.</li>
+      <li><b>외부 도구 연동 불가</b>결과물을 다음에 그대로 붙여 쓰는 템플릿으로 남깁니다.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>미팅에서 먼저 확인할 것</h2>
+    <ol class="ask">
+      <li>올린 사진을 바탕으로 이미지를 생성·편집할 수 있는지, 1인당 생성 한도 <span class="flag">2회차가 달려 있음</span></li>
+      <li>회차별 실제 인원, 생산MD·VMD·5대 직무 밖 응답자(13명) 포함 여부</li>
+      <li>강사의 사내 LLM 접속 방법과 테스트 계정</li>
+      <li>사내 자료를 올려도 되는 범위, 생성 이미지 사용 범위</li>
+      <li>성과 기준: 사전 설문의 주당 소요 시간을 당일과 2~4주 뒤에 비교</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <h2>하반기에는 부서를 잇습니다</h2>
+  <div class="later">
+    <div><b>부서 간 업무 흐름 설계</b><p>판매 리뷰 → 리오더 → 생산 → 매장 연출처럼 실제 흐름 하나를 부서가 함께 설계합니다. 상반기 전달서 템플릿을 이어 붙입니다.</p></div>
+    <div><b>보고서 아티팩트·앱 제작</b><p>상반기 보고서 템플릿을 작은 앱으로 만듭니다. 고객사가 외부 AI 도구를 허용할 때만 엽니다.</p></div>
+  </div>
+</section>
+
+<p class="note">회차별 인원은 고객사 교육수요조사 응답 기준입니다. MD 세분화(상품기획·바잉·생산MD)와 직무기술서 대응은 우리 추정입니다.</p>
+</div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const bar=[['비교 시연',20,'평소 말과 기준을 넣은 말의 결과 비교'],['기준 꺼내기',30,'내 병목의 기준을 네 칸으로'],['실습',100,'초안 → 검토 → 고쳐 지시, 두세 번 반복 후 템플릿 고정'],['검토와 공유',30,'고친 곳 기록, 걸린 시간 비교']];
+document.getElementById('bar').innerHTML=bar.map(b=>`<div class="seg${b[1]===100?' main':''}" style="flex:${b[1]} 1 0"><b>${esc(b[0])}</b><i>${b[1]}분 · ${esc(b[2])}</i></div>`).join('');
+
+const cards=[
+ {k:'k1',no:'1회차',t:'MD: 숫자를 다음 판단으로',who:'상품기획MD(기획바이어), 바잉MD(유통바이어), 생산MD(소싱)',n:14,tk:'판매·재고·일정 숫자를 보고 리오더, 가격, 물량, 납기를 정하는 기준',ex:['시즌 몇 주차에 소진율이 얼마면 리오더나 가격 조정을 검토하는지','품번을 보는 순서: 카테고리 → 품번 → 컬러·사이즈','본부장·해외 본사가 원하는 보고 형식과 길이'],pr:'주간 판매 리뷰 코멘트, 시즌 기획안 초안, 해외 본사·협력사 메일'},
+ {k:'k2',no:'2회차',t:'디자이너·마케팅: 브랜드다움을 조건으로',who:'상품 디자이너, 웹디자이너, 사진 보정 담당, 브랜드·온라인 마케팅, VMD(참가 확정 시)',n:21,tk:'"우리 브랜드답다"는 감각을 타깃, 핏, 소재, 컬러, 톤, 금지 요소로 적는 기준',ex:['타깃 고객과 브랜드가 지향하는 무드','꼭 쓰는 요소와 절대 쓰지 않는 요소','안 팔린 상품, 반응이 낮았던 콘텐츠의 이유'],pr:'이미지 트랙: 무드보드·바리에이션 시안 / 콘텐츠 트랙: 상세페이지·캠페인 카피',flag:'사진 기반 생성 확인 전'},
+ {k:'k3',no:'3회차',t:'영업: 채널 숫자를 읽고 말하기',who:'오프라인 영업(매장·백화점·아울렛), 온라인 영업',n:24,tk:'채널 실적에서 무엇을 이상 신호로 보고, 본부와 거래선에 무엇을 먼저 말할지 정하는 기준',ex:['채널별로 먼저 보는 지표','이상 신호로 보는 패턴: 전주·전년 대비 급변, 특정 매장의 재고 쏠림','보고 받는 사람이 원하는 순서와 길이'],pr:'데일리 매출 코멘트, 주간 보고, 거래선 행사 제안서'}
+];
+document.getElementById('cards').innerHTML=cards.map(c=>`<article class="card ${c.k}"><div class="top"><span class="no">${esc(c.no)}</span><h3>${esc(c.t)}</h3><p class="who">${esc(c.who)}</p></div><dl class="body"><div class="n"><b>${c.n}</b><span>명 응답</span></div><div><dt>이 회차의 암묵지</dt><dd>${esc(c.tk)}</dd></div><div><dt>꺼낼 기준 (예)</dt><dd><ul>${c.ex.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></dd></div><div><dt>대표 실습</dt><dd>${esc(c.pr)}${c.flag?` <span class="flag">${esc(c.flag)}</span>`:''}</dd></div></dl></article>`).join('');
+}
+</script>
+</body>
+</html>
