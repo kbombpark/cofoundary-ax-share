@@ -41,7 +41,7 @@ section{margin-bottom:40px}
 .seg:last-child{border-right:0}
 .seg.main{background:var(--ink);color:var(--bg)}
 .seg b{font-size:15px;font-weight:600;line-height:1.3}
-.seg i{font-style:normal;font-size:13px;opacity:.8;white-space:nowrap}
+.seg i{font-style:normal;font-size:13px;opacity:.8}
 .under{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
 .under p{margin:0;font-size:15px;color:var(--ink2)}
 .under strong{color:var(--ink);display:block;font-size:15px}
@@ -100,7 +100,7 @@ section{margin-bottom:40px}
   <span class="int">내부 공유</span>
 </header>
 
-<h1>패션 현업의 암묵지로 설계한<br>패션 기업 직무별 AI 교육안</h1>
+<h1>현업 암묵지로 설계한<br>패션 기업 직무별 AI 교육안</h1>
 <p class="lead">패션 실무에서 판단을 가르는 것은 회사와 직무마다 다른 기준입니다. AI가 일반론을 내는 이유는 그 기준을 모르기 때문입니다. 이 교육안은 우리가 패션 업무를 정리하며 얻은 암묵지에서 출발해, 참가자가 자기 기준을 꺼내 사내 LLM에 주는 방법을 가르칩니다. 교육 이름은 "내 기준을 아는 AI 만들기"입니다.</p>
 
 <div class="facts">
@@ -162,7 +162,7 @@ section{margin-bottom:40px}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const bar=[['비교 시연',20,'평소 말과 기준을 넣은 말의 결과 비교'],['기준 꺼내기',30,'내 병목의 기준을 네 칸으로'],['실습',100,'초안 → 검토 → 고쳐 지시, 두세 번 반복 후 템플릿 고정'],['검토와 공유',30,'고친 곳 기록, 걸린 시간 비교']];
-document.getElementById('bar').innerHTML=bar.map(b=>`<div class="seg${b[1]===100?' main':''}" style="flex:${b[1]} 1 0"><b>${esc(b[0])}</b><i>${b[1]}분 · ${esc(b[2])}</i></div>`).join('');
+document.getElementById('bar').innerHTML=bar.map(b=>`<div class="seg${b[1]===100?' main':''}" style="flex:${b[1]} 1 0"><b>${esc(b[0])}</b><i>${b[1]}분${b[1]===100?' · '+esc(b[2]):''}</i></div>`).join('');
 
 const cards=[
  {k:'k1',no:'1회차',t:'MD: 숫자를 다음 판단으로',who:'상품기획MD(기획바이어), 바잉MD(유통바이어), 생산MD(소싱)',n:14,tk:'판매·재고·일정 숫자를 보고 리오더, 가격, 물량, 납기를 정하는 기준',ex:['시즌 몇 주차에 소진율이 얼마면 리오더나 가격 조정을 검토하는지','품번을 보는 순서: 카테고리 → 품번 → 컬러·사이즈','본부장·해외 본사가 원하는 보고 형식과 길이'],pr:'주간 판매 리뷰 코멘트, 시즌 기획안 초안, 해외 본사·협력사 메일'},
